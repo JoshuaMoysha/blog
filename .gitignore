@@ -1,0 +1,19 @@
+# Зависимости
+node_modules/
+package-lock.json   # опционально, см. комментарий ниже
+
+# Системный мусор
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Редакторы
+.vscode/
+.idea/
+
+# Логи
+*.log
+
+# Переменные окружения и секреты
+.env
+.env.local
