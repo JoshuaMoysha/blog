@@ -5,7 +5,7 @@
 }
 
 body {
-    background-color: #f4f4f9;
+    background-color: darkgrey;
     font-family: sans-serif;
     display: flex;
     flex-direction: column;
@@ -23,8 +23,11 @@ body {
 
 main {
     display: flex;
-    justify-content: center;
+    flex-direction: column;
+    align-items: center;
     width: 100%;
+    gap: 20px;
+    margin-bottom: 20px;
 }
 
 .menu-container {
@@ -45,5 +48,265 @@ main {
     justify-content: center;
     align-items: center;
     font-size: 18px;
+    font-weight: bold;
+}
+
+body.inner {
+    justify-content: flex-start;
+}
+
+header {
+    width: 100%;
+    display: flex;
+    background-color: #f0f0f0;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    padding: 20px 0;
+    border-bottom: 2px solid #333333;
+    margin-bottom: 40px;
+}
+
+header .namer {
+    position: absolute;
+    left: 40px;
+    top: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    margin-bottom: 0;
+}
+
+header .menu-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+header .menu-button {
+    width: 100px;
+    height: 100px;
+    font-size: 14px;
+    text-align: center;
+    padding: 10px;
+}
+
+@media (max-width: 900px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    header .namer {
+        position: static;
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 600px) {
+    header .menu-button {
+        width: 80px;
+        height: 80px;
+        font-size: 12px;
+    }
+}
+
+.patch-notes {
+    width: 830px;
+    max-width: 100%;
+    background-color: #ffffff;
+    color: #333333;
+    border: 2px solid #333333;
+    padding: 10px 15px;
+    font-size: 14px;
+}
+
+.patch-notes h2 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.patch-notes ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.content {
+    width: 830px;
+    max-width: 100%;
+    background-color: #ffffff;
+    color: #333333;
+    border: 2px solid #333333;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.content h1 {
+    font-size: 32px;
+}
+
+.content p {
+    font-size: 16px;
+}
+
+.about-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.about-text {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    flex-grow: 1;
+}
+
+.about-image {
+    width: 300px;
+    height: 300px;
+    border: 2px solid #333333;
+    flex-shrink: 0;
+}
+
+@media (max-width: 700px) {
+    .about-top {
+        flex-direction: column;
+    }
+
+    .about-image {
+        width: 100%;
+        height: auto;
+    }
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 18px;
+}
+
+.contact-info a {
+    color: #333333;
+    text-decoration: underline;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.form-group input, .form-group textarea {
+    padding: 10px;
+    border: 2px solid #333333;
+    font-size: 16px;
+    font-family: inherit;
+    background-color: #f4f4f9;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.submit-button {
+    align-self: flex-start;
+    padding: 10px 25px;
+    background-color: #ffffff;
+    color: #333333;
+    border: 2px solid #333333;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background-color: #333333;
+    color: #ffffff;
+}
+
+.map-wrapper {
+    margin-top: 20px;
+    border: 2px solid #333333;
+}
+
+.map-wrapper iframe {
+    display: block;
+}
+
+footer {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    margin-top: auto;
+    padding: 10px 40px;
+    border-top: 2px solid #333333;
+    background-color: #f0f0f0;
+    color: #333333;
+    font-size: 16px;
+}
+
+footer p {
+    margin: 0;
+}
+
+footer .footer-year {
+    position: absolute;
+    right: 40px;
+}
+
+@media (max-width: 600px) {
+    footer {
+        flex-direction: column;
+        gap: 5px;
+        padding: 10px 20px;
+    }
+
+    footer .footer-year {
+        position: static;
+    }
+}
+
+.portfolio-main {
+    flex-grow: 1;
+    justify-content: center;
+}
+
+.portfolio-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.portfolio-content img {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    border: 2px solid #333333;
+}
+
+.portfolio-content p {
+    font-size: 24px;
     font-weight: bold;
 }
